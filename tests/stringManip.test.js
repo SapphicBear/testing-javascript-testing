@@ -1,0 +1,1 @@
+const stringFunctions = require("./../functions/stringManip");
